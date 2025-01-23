@@ -123,6 +123,10 @@
   git pull origin main
   ```
 
+- Confirmar la rama en la que estoy:
+  ```bash
+  git branch
+  ```
 ---
 
 ## **Consejos**
